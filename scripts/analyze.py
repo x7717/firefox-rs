@@ -43,9 +43,15 @@ FAST_T, CLASSIC_T = 900_000, 1_200_000
 # +74.23%, top classifier/naive-std/8 +151.74% — РАЗНЫЕ хосты пула, НЕ
 # один раннер — отличие от f3a9631); расширен 10 -> 11 с пре-
 # регистрацией диффа (урок 204, v307_profile.log / запись окна 307).
+# Окно 312: расширен 11 -> 12 с пре-регистрацией диффа (урок 204,
+# v312_prereg.txt пункт 11): +447e710 x44 — idx 331 собственный
+# Benchmark пуша итерации 311 + 43 ночных schedule-перепрогонов
+# НЕИЗМЕННОГО main за простой лупа 3.11-16.12.2026 (все копии = один
+# коммит, профили канон/low/MEDIUM/FAST по раннер-пулу —
+# раннер-варианс в крайней форме, САМОПАРЫ в истории данных).
 WHITELIST_DUPES = {"336e9ff", "415fe95", "2b6489b", "628dd1f", "6a239dc",
                    "76d4050", "68e6dd4", "ff7b23e", "87d7d86", "f3a9631",
-                   "65e4922"}
+                   "65e4922", "447e710"}
 PAIR_RULES = [("/foxjson/", "/serde_json/"), ("/foxurl/", "/url_crate/"),
               ("/foxsearch/", "/std/")]
 
@@ -80,7 +86,7 @@ def main(path):
     cc = Counter(m["cid"] for m in meta)
     dupes = {c: n for c, n in cc.items() if n > 1}
     print(f"коммитов-дублей: {len(dupes)} {sorted(dupes)}")
-    print(f"  белый список 11: {'СОВПАДАЕТ' if set(dupes) == WHITELIST_DUPES else 'РАСХОЖДЕНИЕ!'}")
+    print(f"  белый список {len(WHITELIST_DUPES)}: {'СОВПАДАЕТ' if set(dupes) == WHITELIST_DUPES else 'РАСХОЖДЕНИЕ!'}")
     print(f"  точек (уникальных коммитов): {len(cc)}")
 
     last = meta[-1]
