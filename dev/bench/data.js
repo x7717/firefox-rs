@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797761176995,
+  "lastUpdate": 1797853278062,
   "repoUrl": "https://github.com/x7717/firefox-rs",
   "entries": {
     "Rust Benchmark": [
@@ -179253,6 +179253,476 @@ window.BENCHMARK_DATA = {
             "name": "canonical/url_crate/dirty-all",
             "value": 1561,
             "range": "± 19",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Z User",
+            "email": "z@container"
+          },
+          "committer": {
+            "name": "Z User",
+            "email": "z@container"
+          },
+          "id": "0999dc4ea20a2eee02d3ca59a3929dc7a73b0ad9",
+          "message": "docs: iteration 312: 300-й вердикт ДРЕЙФ СРЕДЫ exit 3 (447e710 idx 374 vs 447e710 idx 373, САМОПАРА того же коммита — кросс-форма канон-vs-LOW; СНАЧАЛА строка профиля (урок 229): судимая = CLASSIC-КАНОН — canary 1360598 INSIDE канон-кластера 1345000-1375000 (low-семья 1201-1262k OUTSIDE), k3 serialize/foxurl/3 = 4, zzz 207980 INSIDE OLD-конверта 203811-226663, small 140 INSIDE нормы 143-153, corpus-all 1181 INSIDE OLD-зоны 1163-1228, профиль 77/1360598 = 5.6593e-05 [OLD] INSIDE OLD-коридора 5.25-5.91e-05 (урок 31); план окна 311 'судимая = точка #332 (Benchmark пуша итерации 311, ожидаемый idx 331)' СБЫЛСЯ С ПАЧКОЙ: точка #331 ПРИШЛА (idx 331, date 2026-11-02T16:58Z — собственный Benchmark пуша итерации 311), НО за простой лупа 3.11-16.12 ночной schedule-Benchmark дал ЕЩЁ 43 точки ТОГО ЖЕ коммита 447e710 (idx 332..374, 44 новых записи, 375 записей, 321 уникальный коммит), судимая = meta[-1] = 447e710 idx 374 date 2026-12-16T15:15Z (уроки 133/123: assert по ФАКТИЧЕСКИМ данным, ВНИМАНИЕ-ветка в масштабе ПАЧКИ); пара от класса судимой (МАШИННОЕ правило 'последний ОДНОКЛАССНЫЙ предшественник' урок 305; код машины строка 191: reversed(meta[:-1]) первый с тем же cls БЕЗ фильтра дублей): idx 373 — САМОПАРА 447e710-vs-447e710 (тот же коммит, интервал 15.0 ч), НО CLASSIC-LOW ПОДФОРМА (canary 1261001 INSIDE low-семьи 1201-1262k, corpus-all 931 INSIDE low-CLASSIC 927-938, zzz 397567 OUTSIDE OLD-конверта, small 129 OUTSIDE нормы 143-153, профиль 5.3925e-05 [OLD]) — КРОСС-ФОРМА пара канон-vs-LOW внутри umbrella-CLASSIC; ФЛАГОВ 9 => НЕ ПАРИТЕТ (урок 148: spread-ветки задействуются); spread 57.8 > 20 И suppressed ['foxsearch'] НЕ пуст => ДРЕЙФ СРЕДЫ exit 3 (ветка suppressed ПЕРВАЯ, top foxjson +11.8% elevated=True НЕ применяется, РЕГРЕСС-ветка НЕ задействована); median 9.67741935483871 rank[37] НЕ-нуль, соседи 8.96358543417367 / 9.87012987012987 НЕ TIE — 220-Й КАНДИДАТ НЕ МАТЕРИАЛИЗОВАЛСЯ (план окна 311 'серия = 0 — следить за 220-м кандидатом'), реестр 89, серия материализаций 0 держится; p10 -36.751397845520636 deltas[7], p90 21.052631578947366 deltas[67]; canary-vs-пары 7.898249089413886 -> +7.90% (норма формы: канон-кластер vs low-семья ~+8%, ОБА INSIDE СВОЕЙ формы); 9 флагов: foxurl/4 +33.3 / foxurl/corpus-all +26.9 / foxurl/3 +24.6 / foxurl/9 +22.9 / foxurl/6 +22.5 / foxurl/1 +21.9 / foxurl/5 +21.9 / foxurl/10 +21.1 / serde_json/small +20.4; 1 точный нуль (САМ КОНТРОЛ serialize/foxurl/3 4->4 НУЛЬ — контрол закрыт даже в кросс-форме); ДИАПАЗОН -49.90..33.33; 23 отрицательных дельт из 75; fp dual max 1.2434497875801753e-14 (worst parse/foxurl/4) — CLEAN; ОТНОШЕНИЯ foxjson +11.8% | foxsearch -42.7% | foxurl +6.7% (exact 11.804001044637346 / -42.6871356279576 / 6.720219435736685, span 54.49113667259495 -> 54 п.п., suppressed ['foxsearch'] — low-форма деградирует find-семью zzz 397k vs 208k, top foxjson +11.80% elevated=True); ДРЕЙФ = СРЕДА, НЕ код: САМОПАРА одного коммита через 15 ч — раннер-пул дал разные подформы (канон vs low) — гипотеза раннер-варианс ПОДТВЕРЖДЕНА В КРАЙНЕЙ ФОРМЕ (машинный итог: 'разные VM/микроархитектуры пула, не код; для точного вердикта — повторный прогон'); откат НЕ нужен (код не тронут: git 0a19148->447e710 = docs, стазис крейтов; ДРЕЙФ не триггерит откат))",
+          "timestamp": "2026-12-16T18:25:33Z",
+          "url": "https://github.com/x7717/firefox-rs/commit/0999dc4ea20a2eee02d3ca59a3929dc7a73b0ad9"
+        },
+        "date": 1797853273621,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "parse/foxjson/small",
+            "value": 87,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/serde_json/small",
+            "value": 292,
+            "range": "± 2",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxjson/session-500",
+            "value": 90518,
+            "range": "± 786",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/serde_json/session-500",
+            "value": 452198,
+            "range": "± 2362",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxjson/session-5000",
+            "value": 948652,
+            "range": "± 5477",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/serde_json/session-5000",
+            "value": 4695690,
+            "range": "± 23856",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxjson/nums-5000",
+            "value": 540534,
+            "range": "± 6220",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/serde_json/nums-5000",
+            "value": 2883414,
+            "range": "± 17619",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxjson/strs-5000",
+            "value": 229815,
+            "range": "± 1270",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/serde_json/strs-5000",
+            "value": 1329147,
+            "range": "± 11462",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "classifier/foxsearch-multi/8",
+            "value": 4749,
+            "range": "± 20",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "classifier/naive-fox/8",
+            "value": 39524,
+            "range": "± 156",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "classifier/naive-std/8",
+            "value": 64681,
+            "range": "± 194",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "classifier/foxsearch-multi/32",
+            "value": 10752,
+            "range": "± 24",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "classifier/naive-fox/32",
+            "value": 175606,
+            "range": "± 1026",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "classifier/naive-std/32",
+            "value": 408887,
+            "range": "± 1181",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "multi/foxsearch-multi/2",
+            "value": 353932,
+            "range": "± 553",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "multi/naive-fox/2",
+            "value": 705635,
+            "range": "± 664",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "multi/naive-std/2",
+            "value": 1617552,
+            "range": "± 6321",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "multi/foxsearch-multi/4",
+            "value": 589699,
+            "range": "± 1455",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "multi/naive-fox/4",
+            "value": 1569374,
+            "range": "± 2464",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "multi/naive-std/4",
+            "value": 3110018,
+            "range": "± 14999",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "multi/foxsearch-multi/8",
+            "value": 1085656,
+            "range": "± 2909",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "multi/naive-fox/8",
+            "value": 3378106,
+            "range": "± 5569",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "multi/naive-std/8",
+            "value": 7657001,
+            "range": "± 45521",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "find/foxsearch/Mozilla Corporation",
+            "value": 353527,
+            "range": "± 830",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "find/std/Mozilla Corporation",
+            "value": 971207,
+            "range": "± 8773",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "find/foxsearch/горячие пути",
+            "value": 350943,
+            "range": "± 279",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "find/std/горячие пути",
+            "value": 657880,
+            "range": "± 3652",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "find/foxsearch/https://example.com/search?q=firefox+rust&lang=ru",
+            "value": 439828,
+            "range": "± 1936",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "find/std/https://example.com/search?q=firefox+rust&lang=ru",
+            "value": 579386,
+            "range": "± 5524",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "find/foxsearch/zzz-absent-zzz",
+            "value": 351274,
+            "range": "± 422",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "find/std/zzz-absent-zzz",
+            "value": 1374159,
+            "range": "± 14501",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/0",
+            "value": 42,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/0",
+            "value": 195,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/1",
+            "value": 57,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/1",
+            "value": 303,
+            "range": "± 2",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/2",
+            "value": 47,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/2",
+            "value": 238,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/3",
+            "value": 47,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/3",
+            "value": 237,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/4",
+            "value": 47,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/4",
+            "value": 226,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/5",
+            "value": 49,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/5",
+            "value": 233,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/6",
+            "value": 31,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/6",
+            "value": 159,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/7",
+            "value": 74,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/7",
+            "value": 249,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/8",
+            "value": 63,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/8",
+            "value": 261,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/9",
+            "value": 55,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/9",
+            "value": 278,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/10",
+            "value": 42,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/10",
+            "value": 237,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/11",
+            "value": 52,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/11",
+            "value": 261,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/12",
+            "value": 43,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/12",
+            "value": 283,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/13",
+            "value": 47,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/13",
+            "value": 226,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/foxurl/corpus-all",
+            "value": 734,
+            "range": "± 3",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "parse/url_crate/corpus-all",
+            "value": 3719,
+            "range": "± 13",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "serialize/foxurl/0",
+            "value": 24,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "serialize/foxurl/1",
+            "value": 78,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "serialize/foxurl/2",
+            "value": 16,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "serialize/foxurl/3",
+            "value": 2,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "serialize/foxurl/4",
+            "value": 48,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "serialize/foxurl/5",
+            "value": 58,
+            "range": "± 0",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "serialize/foxurl/6",
+            "value": 99,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "serialize/foxurl/dirty-all",
+            "value": 352,
+            "range": "± 1",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "canonical/foxurl/corpus-all",
+            "value": 876,
+            "range": "± 3",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "canonical/url_crate/corpus-all",
+            "value": 3694,
+            "range": "± 19",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "canonical/foxurl/dirty-all",
+            "value": 747,
+            "range": "± 4",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "canonical/url_crate/dirty-all",
+            "value": 2004,
+            "range": "± 9",
             "unit": "ns/iter"
           }
         ]
